@@ -1,0 +1,345 @@
+@font-face {
+	font-family: "Open Sans";
+
+src: url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300&display=swap') format('woff2'); /*https://codepen.io/andrewhaw/pen/gbPbwZv/bfac721d963080069e7156881ba5bd03?editors=1100, https://www.w3schools.com/css/css_font_google.asp */
+font-weight: 500;
+
+font-display: swap;
+}
+
+.open-sans{
+	/* A reminder that we still want to offer different 'options' that at least feel similar to our font */
+	font-family: "Open Sans", serif;
+	font-size: 1.5em;
+}
+
+body, nav{
+  font-family:'Open Sans', sans-serif;
+}
+
+
+.navbar{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+
+    gap: 3rem;
+    padding-bottom: .7%;
+    border-bottom: 1px solid black;
+
+}
+
+.navbar a{ /* https://www.youtube.com/watch?v=f3uCSh6LIY0 */
+    
+    color: black;
+    text-decoration: none;
+    font-size: 1.25em;
+    letter-spacing: -1px; /*https://www.w3schools.com/cssref/pr_text_letter-spacing.php*/
+}
+
+.navbar a:hover {
+  text-decoration: underline; /*https://www.w3schools.com/cssref/pr_text_text-decoration.php*/
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6vw;
+    padding: .3rem;
+    margin-top: 8.7rem;
+    margin-bottom: 3.1rem;
+
+    background-color: white;
+}
+
+.header h1{
+    font-size: 6.5vw;
+    text-align: left;
+    margin: 0;
+    width: 65%;
+    line-height: 80%;/*https://www.w3schools.com/cssref/pr_dim_line-height.php*/
+    
+    word-wrap: break-word; /*https://www.w3schools.com/cssref/css3_pr_word-wrap.php*/
+    letter-spacing: -.2rem;
+}
+
+.header img.decor{
+    width: 11vw;
+    height: auto;
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+}
+
+
+.banner{
+    width: 82%; /*div hasa set size)*/
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+h2{
+    text-wrap: wrap;
+    text-align: center;
+    
+    font-size: 3vw;
+    line-height: 95%;
+    font-weight: 400;
+    letter-spacing: -.2vw;
+
+    max-width: 40rem;
+    min-width: 30rem;
+    margin-left: auto;
+    margin-right: auto; /*https://www.w3schools.com/css/css_margin.asp*/
+    margin-top: 13rem;
+
+}
+
+
+@media (max-width: 31rem) { /* from the lecture video*/
+  .all-search-buttons {
+    gap: 1vw;
+  }
+}
+
+
+figure{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center
+}
+
+figure img{
+    max-width: 78%;
+    height: auto;
+    display: block; 
+    border-radius: 1.5rem;
+    margin-bottom: 8.7rem;
+
+}
+
+.searchbar{ /* already know what you're looking for*/
+    text-align: center;
+    margin-top: 2vw;
+    margin-bottom: -5vw;
+
+}
+
+.search-container{
+    width: 75%;
+    margin: 0 auto 1rem;
+    
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.search-container input{
+    font-size: clamp(1rem, 2vw, 2rem);
+
+    padding-left: 2rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    width: 100%;
+    height:fit-content;
+    border-radius: 6.25rem;
+    display: block;
+}
+
+.all-search-buttons{
+    display: flex;
+    justify-content: space-between; /*https://stackoverflow.com/questions/75781347/how-to-make-one-button-aligned-to-the-left-side-and-one-to-the-right*/
+    align-items: center;
+    width: 80%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    gap: 20rem;
+    white-space: nowrap; /*https://www.w3schools.com/cssref/tryit.php?filename=trycss_text_white-space*/
+
+}
+
+.filter-buttons{ /*(all buttons) https://coder-coder.com/how-to-center-button-with-html-css/*/
+    display: flex;
+    align-items: center;    
+ /*https://stackoverflow.com/questions/27722872/make-button-width-fit-to-the-text */
+    /* height: fit-content; */
+    width: auto;
+    gap: .5vw;
+}
+
+.filter-buttons li{ /*ysan told me to do this (tag buttons)*/
+    border: 1px solid black;
+    border-radius: 1000px;
+    padding: .5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    cursor: pointer;
+    width: fit-content;
+    white-space: nowrap;
+    font-size: clamp(1rem, 2vw, 2rem);
+
+
+    list-style-type: none; /*https://www.youtube.com/watch?v=2TcqV3k_png (search button)*/
+}
+
+.filter-buttons li:hover {
+  background-color: gray;
+  color: white;
+}
+
+.enter-button li{
+    border: 1px solid black;
+    border-radius: 2000px;
+    padding: .75rem 2.12rem;
+    cursor: pointer;
+
+    font-size: clamp(1rem, 2vw, 2rem);
+    
+    list-style-type: none;
+
+    background-color: black;
+    color: white;
+}
+
+.enter-button li:hover {
+  background-color: gray;
+  color: white;
+}
+
+
+.all-cards{ 
+    display: flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    
+    width: 80%, 1200px;
+
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    gap: 2rem;
+    padding: 0 12rem;
+    
+}
+
+.card{ 
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 20rem;
+}
+
+.card img{
+    border-radius: 1rem;
+    height: auto;
+}
+
+.container{ /* container for th content*/
+    display: flex; 
+    width: 10vw;
+    justify-content: space-between;
+    margin: 0 auto;
+
+    align-items: flex-end; /*https://css-tricks.com/almanac/properties/a/align-items/*/
+
+}
+
+.dog-name{
+  display: flex;
+  justify-content: space-around;
+  gap: 10rem;
+}
+
+
+.about-us{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 3rem;
+
+    max-width: 1269px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 15%;
+    box-sizing: border-box;
+    flex-wrap: nowrap;
+}
+
+.about-us .text-content,
+.about-title,
+.about-us p,
+.about-us a{
+    flex: 1 1 32.5rem;
+    min-width: 280px;
+    text-align: left;
+    margin: 0; 
+    box-sizing: border-box;
+}
+
+.about-us p{
+    max-width: 37rem;
+    padding-top: 1.8rem;
+    padding-bottom: 3rem;
+}
+
+.about-us .aboutimg{
+    flex: 0 0 30rem;
+    width: 30rem;
+    max-width: 100%;
+    height: auto;
+    border-radius: 5%;
+    object-fit: cover;
+    order: 2; /*my friends helped me align the about section so that the responsiveness worked but this is basically what makes the text wrap so that the image comes before the text*/
+}
+
+@media (max-width: 1270px) {
+    .about-us{
+        flex-direction: column;
+        align-items: center;
+        padding-top: 4rem;
+        max-width: 65%;
+        margin: 0 auto;
+    }
+
+    .about-us .aboutimg{
+        width: 100%;
+        max-width: 700px;
+        flex: 0 0 auto;
+        order: 1;
+        margin: 0 auto;
+    }
+
+    .about-us .text-content,
+    .about-title,
+    .about-us p,
+    .about-us a{
+        width: 100%;
+        max-width: 900px;
+        order: 2;
+    }
+}
+
+.about-us a{
+    border: 1px solid black;
+    border-radius: 1000px;
+    padding: 12px 34px;
+    cursor: pointer;
+    width: fit-content;;
+    line-height: 20%;
+    font-size: 1.15rem;
+    list-style-type: none;
+
+    background-color: black;
+    color: white;
+}
+
+.about-us a:hover {
+  background-color: gray;
+  color: white;
+}
